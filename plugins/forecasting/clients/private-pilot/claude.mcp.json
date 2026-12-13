@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "forecasting": {
+      "type": "http",
+      "url": "https://forecasting-mcp-oauth-154742125932.us-central1.run.app/mcp/"
+    }
+  }
+}

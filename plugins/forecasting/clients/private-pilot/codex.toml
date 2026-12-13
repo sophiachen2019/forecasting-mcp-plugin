@@ -1,0 +1,4 @@
+[mcp_servers.forecasting]
+url = "https://forecasting-mcp-oauth-154742125932.us-central1.run.app/mcp/"
+startup_timeout_sec = 30
+tool_timeout_sec = 180

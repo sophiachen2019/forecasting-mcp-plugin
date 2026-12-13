@@ -1,0 +1,16 @@
+{
+  "name": "s-curve-forecasting",
+  "interface": {
+    "displayName": "Forecasting Agent"
+  },
+  "plugins": [
+    {
+      "name": "forecasting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/forecasting"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

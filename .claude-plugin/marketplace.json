@@ -1,0 +1,16 @@
+{
+  "name": "s-curve-forecasting",
+  "owner": {
+    "name": "S-Curve Data"
+  },
+  "metadata": {
+    "description": "Forecast time series, compare models and track saved forecasts in Claude Code or Codex."
+  },
+  "plugins": [
+    {
+      "name": "forecasting",
+      "source": "./plugins/forecasting",
+      "description": "Analyze time series and compare forecasts using the Forecasting Agent Platform MCP tools."
+    }
+  ]
+}

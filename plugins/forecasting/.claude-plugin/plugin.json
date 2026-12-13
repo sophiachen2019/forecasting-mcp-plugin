@@ -1,0 +1,9 @@
+{
+  "name": "forecasting",
+  "version": "0.5.0",
+  "description": "Analyze time series and compare forecasts using the Forecasting Agent Platform MCP tools.",
+  "author": {
+    "name": "S-Curve Data"
+  },
+  "skills": "./skills/"
+}

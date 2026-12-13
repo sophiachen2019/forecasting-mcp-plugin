@@ -1,0 +1,18 @@
+{
+  "name": "forecasting",
+  "version": "0.5.0",
+  "description": "Analyze time series and compare forecasts using the Forecasting Agent Platform MCP tools.",
+  "author": {
+    "name": "S-Curve Data"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Forecasting",
+    "shortDescription": "Forecast metrics and explain the evidence.",
+    "longDescription": "Shared forecasting workflow instructions for an independently configured Forecasting Agent Platform MCP connection.",
+    "developerName": "S-Curve Data",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Check my connection and guide me through my first forecast."
+  }
+}
