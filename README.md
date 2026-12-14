@@ -14,6 +14,12 @@ Run `/mcp`, select **forecasting**, choose **Authenticate**, then sign in with y
 
 ## Codex
 
+Already installed from the public repository? Run `codex plugin marketplace upgrade s-curve-forecasting` and then `codex plugin add forecasting@s-curve-forecasting`.
+
+If Codex says this marketplace already uses a different source, check your configured source first. Only if it is the old private `sophiachen2019/forecasting-plugin` marketplace, run `codex plugin marketplace remove s-curve-forecasting` before the commands below. This leaves the separate MCP connection in place.
+
+For a new installation or migration, run
+
 ```sh
 codex plugin marketplace add https://github.com/sophiachen2019/forecasting-mcp-plugin.git
 codex plugin add forecasting@s-curve-forecasting
